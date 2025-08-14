@@ -76,7 +76,7 @@ input[type="checkbox"]:checked::after {
 }
 .cards > div:first-child,
 .cards > div:nth-child(2){
-    width: 12em;
+    width: 10em;
     height: 8em;
     border: 1px solid black;
     border-radius: 10px;
@@ -85,6 +85,7 @@ input[type="checkbox"]:checked::after {
     padding: 3%;
     display: flex;
     flex-wrap: wrap;
+    gap: 4px;
     background-color: white;
     box-shadow: 0 0 10px black;
 }
