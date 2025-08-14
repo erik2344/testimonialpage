@@ -1,0 +1,144 @@
+body{
+    display: flex;
+    align-items: center;
+    min-height: 100vh;
+    font-family: 'Lato', sans-serif;
+}
+.parent {
+    display: flex;
+    flex-direction: row;
+}
+.text{
+    box-sizing: border-box;
+    width: 50%;
+    padding: 4%;
+    padding-right: 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+.text div:first-child{
+    background-color: rgb(255, 208, 0);
+    width: 4em;
+    height: 4em;
+    border-radius: 100%;    
+    background-image: url(img/icon1.png);
+    background-size: 80%;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+.text div:nth-child(2){
+    max-width: 90%;
+}
+.text div:nth-child(2) h2{
+    font-size: 2em;
+}
+.text div:nth-child(2) p{
+    font-size: 1.3em;
+    color: rgb(145, 145, 146);
+}
+.text div:nth-child(3){
+    color: rgb(145, 145, 146);
+}
+.text div:nth-child(3) input[type=checkbox]{
+    appearance: none;
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    width: 20px;
+    height: 20px;
+    border: 1px solid #555;
+    border-radius: 50%; 
+    background-color: white;
+    cursor: pointer;
+    display: inline-block;
+    vertical-align: middle;
+    position: relative;
+}
+.text div:nth-child(3) input[type=checkbox]:checked{
+    background-color: #4caf50;
+    border-color: #4caf50;
+}
+input[type="checkbox"]:checked::after {
+    content: "✔";
+    color: white;
+    font-size: 14px;
+    position: absolute;
+    top: 1px;
+    left: 3px;
+}
+.cards{
+    width: 50%;
+}
+.cards{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+.cards > div:first-child,
+.cards > div:nth-child(2){
+    width: 12em;
+    height: 8em;
+    border: 1px solid black;
+    border-radius: 10px;
+    margin: 2%;
+    position: relative;
+    padding: 3%;
+    display: flex;
+    flex-wrap: wrap;
+    background-color: white;
+    box-shadow: 0 0 10px black;
+}
+.cards > div:first-child{
+    margin-left: 10em;
+}
+.icon1{
+    width: 40%;
+    height: 20%;
+    background-size: contain;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+#icon-google{
+    background-image: url(img/icon1google.png);
+    background-size: 85%;
+}
+#icon-meta{
+    background-image: url(img/icon1meta.png);
+    background-size: 150%;
+}
+.icon2{
+    width: 40%;
+    height: 20%;
+    background-image: url(img/icon2.png);
+    background-size: contain;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+.text-card h3{
+    font-size: 1.5em;
+    margin: 0;
+}
+.text-card p{
+    font-size: 1em;
+    color: rgb(145, 145, 146);
+}
+@media (max-width: 780px) {
+    .parent {
+        flex-direction: column;
+        align-items: center;
+    }
+    .text, .cards {
+        width: 100%;
+    }
+    .text div:first-child {
+        margin-bottom: 20px;
+    }
+    .cards{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+    .cards div:first-child{
+        margin-left: 0;
+    }
+}
